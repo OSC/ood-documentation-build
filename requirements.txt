@@ -2,7 +2,7 @@ sphinx==7.4.6
 sphinx-rtd-theme==2.0.0
 sphinxcontrib-plantuml==0.30
 sphinxcontrib-httpdomain==1.7.0
-docutils==0.20
+docutils==0.23.1
 sphinx-tabs==3.4.5
 sphinxcontrib-spelling
 myst-parser
